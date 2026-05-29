@@ -136,6 +136,7 @@ def render(args, store):
         if not unified:
             out.append("  未命中磁力资源。")
         else:
+            out.append("提示：所有磁力链接都可以预览视频/文件结构（小概率失效），回复「预览磁力第N个」即可。")
             seen = set()
             deduped = []
             for r in unified:
@@ -153,7 +154,6 @@ def render(args, store):
                     out.append(f"{i}) {title}\n   {r['magnet_link']}")
             if len(deduped) > args.magnet_display_max:
                 out.append(f"  …还有 {len(deduped) - args.magnet_display_max} 条磁力未显示")
-            out.append("\n提示：所有磁力链接都可以预览视频/文件结构（小概率失效），回复「预览磁力第N个」即可。")
     return "\n".join(out)
 
 
