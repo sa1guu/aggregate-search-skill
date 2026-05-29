@@ -1,0 +1,8 @@
+{
+  "pansou_url": "http://localhost:8888",
+  "pansou_token": "",
+  "magnet_url": "https://clg.clgapp4.xyz",
+  "proxy": "",
+  "proxy_required": false,
+  "_comment": "doctor.py 会覆盖此文件。代理仅用于 whatslink 预览；PanSou/磁力狗一般直连即可。"
+}
